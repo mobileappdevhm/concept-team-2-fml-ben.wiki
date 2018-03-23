@@ -1,3 +1,3 @@
 # Team 2 Wiki
 
-Nothing in here yet!
+Solution proposal from Ben (BullshitPingu): [here](solution-proposal-ben)
