@@ -26,8 +26,8 @@ Let's go over each View briefly.
 **_o_** [STRETCH] provide an option for the User to sign off a class if in current or approaching semester<br>
 - **Covers UX features:**<br>
 2, 4, 6, 8, 9<br>
-- **Concept Art / Prototype of View**<br>
-![](https://imgur.com/jMxCSZE)<br>
+- **Concept Art / Prototype of View**<br><br>
+![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
 _Will follow shortly, work in progress_
 
 #### 2. TableView - Catalog
@@ -40,8 +40,8 @@ _Will follow shortly, work in progress_
 **_o_** When exiting view and having selected classes to participate in provide segue to actual sign up process<br>
 - **Covers UX features:**<br>
 1, 1.1, 1.2, 2, 4, 5, 7<br>
-- **Concept Art / Prototype of View**<br>
-![Placeholder](https://i.imgur.com/jMxCSZE.gifv)<br>
+- **Concept Art / Prototype of View**<br><br>
+![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
 _Will follow shortly, work in progress_
 
 #### 3. Horizontal Split ContainerView - Locations
@@ -52,8 +52,8 @@ _Will follow shortly, work in progress_
 **_o_** [STRETCH] Use colours as a mapping of classes to buildings ….(a dot with a color is on each building and lectures are marked with color as well)<br>
 - **Covers UX features:**<br>
 2, 3<br>
-- **Concept Art / Prototype of View**<br>
-![](https://imgur.com/jMxCSZE)<br>
+- **Concept Art / Prototype of View**<br><br>
+![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
 _Will follow shortly, work in progress_
 
 #### 4. StackView - Profile 
@@ -63,8 +63,8 @@ _Will follow shortly, work in progress_
 **_o_** Present current profile and app information for example: Version, Logout button…<br>
 - **Covers UX features:**<br>
 9, 7.1<br>
-- **Concept Art / Prototype of View**<br>
-![](https://imgur.com/jMxCSZE)<br>
+- **Concept Art / Prototype of View**<br><br>
+![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
 _Will follow shortly, work in progress_
 
 ***
