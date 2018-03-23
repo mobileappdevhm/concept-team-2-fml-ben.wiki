@@ -41,7 +41,7 @@ _Will follow shortly, work in progress_
 - **Covers UX features:**<br>
 1, 1.1, 1.2, 2, 4, 5, 7<br>
 - **Concept Art / Prototype of View**<br>
-![](https://imgur.com/jMxCSZE)<br>
+![Placeholder](https://i.imgur.com/jMxCSZE.gifv)<br>
 _Will follow shortly, work in progress_
 
 #### 3. Horizontal Split ContainerView - Locations
