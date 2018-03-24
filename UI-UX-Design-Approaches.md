@@ -18,6 +18,9 @@
 ### **Basic Concept**
 This design is centred around 4 Main-Views, navigation through each of them will be coordinated by a NavigationBar that follows the user throughout every View.<br>
 Let's go over each View briefly.
+***
+![OverviewStoryboard](https://i.imgur.com/4iVOVV2.png)
+***
 ### **View Concept** 
 #### 1. TableView - Your Selection
 - **Core Description:**<br>
@@ -27,9 +30,7 @@ Let's go over each View briefly.
 - **Covers UX features:**<br>
 2, 4, 6, 8, 9<br>
 - **Concept Art / Prototype of View**<br><br>
-![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
-_Will follow shortly, work in progress_
-
+![YourSelection](https://i.imgur.com/uJLUoZB.png)
 #### 2. TableView - Catalog
 - **Core Description:**<br>
 **_o_** TableView presenting all classes<br>
@@ -41,8 +42,7 @@ _Will follow shortly, work in progress_
 - **Covers UX features:**<br>
 1, 1.1, 1.2, 2, 4, 5, 7<br>
 - **Concept Art / Prototype of View**<br><br>
-![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
-_Will follow shortly, work in progress_
+![Catalog](https://i.imgur.com/znhqCA0.png)
 
 #### 3. Horizontal Split ContainerView - Locations
 - **Core Description:**<br>
@@ -53,8 +53,7 @@ _Will follow shortly, work in progress_
 - **Covers UX features:**<br>
 2, 3<br>
 - **Concept Art / Prototype of View**<br><br>
-![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
-_Will follow shortly, work in progress_
+![HorizontalSplit](https://i.imgur.com/2Zu6apJ.png)
 
 #### 4. StackView - Profile 
 - **Core Description**: <br>_(probably each of these should trigger segue to detailed view)_<br>
@@ -64,8 +63,7 @@ _Will follow shortly, work in progress_
 - **Covers UX features:**<br>
 9, 7.1<br>
 - **Concept Art / Prototype of View**<br><br>
-![Placeholder](https://uc.com.sg/wp-content/uploads/2014/08/img300x300622-330x300.png)
-_Will follow shortly, work in progress_
+![ProfileStackView](https://i.imgur.com/6dpgvYD.png)
 
 ***
 ## Your Concept ? 
