@@ -53,7 +53,7 @@ Let's go over each View briefly.
 - **Covers UX features:**<br>
 2, 3<br>
 - **Concept Art / Prototype of View**<br><br>
-![HorizontalSplit](https://i.imgur.com/2Zu6apJ.png)
+![HorizontalSplit](https://i.imgur.com/8cSmfvs.png)
 
 #### 4. StackView - Profile 
 - **Core Description**: <br>_(probably each of these should trigger segue to detailed view)_<br>
