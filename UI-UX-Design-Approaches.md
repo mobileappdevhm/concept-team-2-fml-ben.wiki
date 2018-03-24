@@ -26,7 +26,7 @@ Let's go over each View briefly.
 - **Core Description:**<br>
 **_o_** Display all selected (also pending) lectures in a ListViewdisplay, (previous Semesters and current Semester)<br>
 **_o_** Click on TableCell drops down a short Description, contact data of lecturer and the Building it takes/took place in<br>
-**_o_** [STRETCH] provide an option for the User to sign off a class if in current or approaching semester<br>
+**_o_** [STRETCH] provide an option for the User to sign out off a class if in current or approaching semester<br>
 - **Covers UX features:**<br>
 2, 4, 6, 8, 9<br>
 - **Concept Art / Prototype of View**<br><br>
@@ -37,7 +37,7 @@ Let's go over each View briefly.
 **_o_** Click on TableCell drops down a short Description, contact data of lecturer and the Building it takes/took place in<br>
 **_o_** Visual labels (displayed as coloured lines on the cell) indicate Department, Building and if CiE<br>
 **_o_** SearchBar on top of view can be used to search for labels or specific string<br>
-**_o_** Checkbox on every TableCell can be clicked to select intent to assign user to that class<br>
+**_o_** Checkbox on every TableCell detail can be clicked to select intent to assign user to that class<br>
 **_o_** When exiting view and having selected classes to participate in provide segue to actual sign up process<br>
 - **Covers UX features:**<br>
 1, 1.1, 1.2, 2, 4, 5, 7<br>
