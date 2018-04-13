@@ -1,0 +1,1 @@
+My concept is a simple flutter app with expandable Lists and the ability to mark those courses which are suited to a person. Saved courses are saved on a second page. 
