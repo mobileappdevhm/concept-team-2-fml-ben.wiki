@@ -1,4 +1,4 @@
-Here is a list from all our paper prototypes:
+Here is a list from all our shity paper prototypes:
 
 
 Eduard Bartolovc:
