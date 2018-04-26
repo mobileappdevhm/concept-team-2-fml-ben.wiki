@@ -11,3 +11,6 @@ Nikita Hans
 ## Easy way to find courses in englisch
 ![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/storyboards/20180426_174638.jpg) 
 Eduard Bartolovic 
+##Finding classes & Registration
+![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/storyboards/AppStoryBoards.jpg)
+Hayden Hudgins
