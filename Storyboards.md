@@ -8,5 +8,6 @@ Nikita Hans
 ## Find CiE lectures only
 ![Imgur](https://i.imgur.com/lWXG3Pi.jpg)
 Nikita Hans
-## easy way to find courses in englisch
-![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/storyboards/20180426_174638.jpg)  
+## Easy way to find courses in englisch
+![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/storyboards/20180426_174638.jpg) 
+Eduard Bartolovic 
