@@ -13,3 +13,6 @@ Felix Peither:
 Hayden Hudgins:
 ![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/paperProtos/HaydenPaperProto1.jpg)
 ![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/paperProtos/HaydenPaperProto2.jpg)
+
+Dimitri Krivoj:
+![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/paperProtos/sketch.jpg)
