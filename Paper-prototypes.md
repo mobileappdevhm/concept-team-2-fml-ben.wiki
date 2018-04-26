@@ -9,3 +9,7 @@ Eduard Bartolovc:
 Felix Peither:
 
 ![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/Paper%20Prototype%20Log%20In.jpeg)
+
+Hayden Hudgins:
+![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/paperProtos/HaydenPaperProto1.jpg)
+![](https://github.com/mobileappdevhm/concept-team-2-fml-ben/blob/master/docs/paperProtos/HaydenPaperProto2.jpg)
